@@ -10,7 +10,7 @@ window.PORTFOLIO_CONTACT = {
 // Kosong atau gagal dimuat: coba assets/fotoprofil.png, .jpg, .jpeg,
 // lalu tampilkan inisial JDN jika semua tidak tersedia.
 window.PORTFOLIO_PROFILE = {
-  imageUrl: "",
+  imageUrl: "https://files.catbox.moe/18r2rl.jpg",
   imageAlt: "Potret Junior Dwi Narko",
   objectPosition: "center" // Misalnya "center top" untuk wajah di atas.
 };
