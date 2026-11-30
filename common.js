@@ -12,12 +12,18 @@ menuButton.addEventListener("click", () => {
 });
 navigation.querySelectorAll("a").forEach(link => link.addEventListener("click", closeMenu));
 document.addEventListener("keydown", event => { if(event.key === "Escape" && navigation.classList.contains("open")){ closeMenu(); menuButton.focus(); } });
+const english = document.documentElement.lang === "en";
+const languageLink = document.querySelector(".language-link");
+const otherLanguage = languageLink.getAttribute("href");
+function syncLanguageLink() { languageLink.href = otherLanguage + location.hash; }
+syncLanguageLink();
+window.addEventListener("hashchange", syncLanguageLink);
 function applyTheme(theme){
   const light = theme !== "dark";
   document.body.dataset.theme = light ? "light" : "dark";
   themeButton.setAttribute("aria-pressed", String(light));
-  themeButton.textContent = light ? "☾ Laut malam" : "☀ Laut pagi";
-  themeButton.setAttribute("aria-label", "Pilih tampilan " + (light ? "gelap" : "terang"));
+  themeButton.textContent = english ? (light ? "☾ Night sea" : "☀ Morning sea") : (light ? "☾ Laut malam" : "☀ Laut pagi");
+  themeButton.setAttribute("aria-label", english ? (light ? "Switch to dark mode" : "Switch to light mode") : "Pilih tampilan " + (light ? "gelap" : "terang"));
   document.querySelector('meta[name="theme-color"]').content = light ? "#edf8fc" : "#102d40";
 }
 try { applyTheme(localStorage.getItem("junior-theme")); } catch { applyTheme("light"); }

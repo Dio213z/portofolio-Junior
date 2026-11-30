@@ -14,6 +14,7 @@
   }
   const files=[...new Set([preferred,"assets/fotoprofil.png","assets/fotoprofil.jpg","assets/fotoprofil.jpeg"].filter(Boolean))];
   photo.alt=typeof profile.imageAlt==="string" && profile.imageAlt.trim()?profile.imageAlt:"Potret Junior Dwi Narko";
+  if(document.documentElement.lang==="en" && photo.alt==="Potret Junior Dwi Narko") photo.alt="Portrait of Junior Dwi Narko";
   if(typeof profile.objectPosition==="string" && CSS.supports("object-position",profile.objectPosition)) photo.style.objectPosition=profile.objectPosition;
   photo.referrerPolicy="no-referrer";
   let next=0;
