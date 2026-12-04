@@ -5,3 +5,11 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 
 .language-link{color:inherit;padding:5px;font-size:12px;text-underline-offset:3px}.achievement-image img{object-fit:contain}
+
+/* Completed project documentation: preserve the full supplied image. */
+.project{display:flex;flex-direction:column;align-items:flex-start}
+.project-photo{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:2/1;background:var(--sea);border:1px solid var(--line);border-radius:8px;overflow:hidden;margin-bottom:20px}
+.project-photo img{display:block;width:100%;height:100%;object-fit:contain}
+.project-photo:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.project p{min-height:0;flex:1}
+.project-link{margin-top:12px;font-size:13px}

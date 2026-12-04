@@ -54,16 +54,18 @@ Masukkan gambar ke folder **asset** (tanpa s):
 
 Gunakan satu foto per nomor. Saat build Vercel, semua file terdaftar otomatis dan diurutkan numerik; nomor boleh melompat. Commit gambar bersama kode ke GitHub untuk memperbarui website.
 
-Saat membuka HTML langsung atau memakai hosting tanpa build, gunakan nomor berurutan mulai 1: pencarian berhenti pada nomor pertama yang kosong. Untuk galeri dengan nomor melompat di komputer, jalankan `node scripts/build-prestasi.mjs` lalu buka `dist/prestasi.html`.
+Saat membuka HTML langsung, daftar gambar berada di prestasi-data.js. Tambahkan nama file baru ke daftar tersebut, atau jalankan build untuk membuat daftar baru. Untuk galeri dengan nomor melompat di komputer, jalankan `node scripts/build-prestasi.mjs` lalu buka `dist/prestasi.html`.
 
 Folder **assets** menyimpan font/foto profil/favicon; **asset** menyimpan prestasi. Klik gambar di galeri untuk memperbesar, lalu tutup dengan × atau Escape.
 
-## Tiga demo proyek
-- **Suhu Pantai:** konversi Celsius ↔ Fahrenheit. Bukan data cuaca langsung.
-- **Dadu Digital:** angka acak 1–6, penghitung lemparan, dan reset. Nilai yang sama dapat muncul berturut-turut.
-- **Hitung Langkah:** penghitung manual 0–9.999 dengan tambah/kurang/reset. Tidak memakai sensor langkah.
+## Project yang sudah dikerjakan
+- Branding Bara Api — dokumentasi konsep merek.
+- Flowchart Kalkulator — dokumentasi percabangan aritmetika.
+- Program Input Data Barang — dokumentasi tampilan input barang.
 
-Ini contoh proyek bawaan untuk latihan, bukan klaim karya/sertifikat terdahulu Junior. Data demo direset saat dibuka ulang. Foto dan karya pribadi belum diberikan.
+Klik foto atau tautan pada kartu untuk membuka gambar penuh. Foto yang diberikan ditampilkan tanpa dipotong ulang. Ini dokumentasi, bukan aplikasi interaktif.
+
+Galeri memuat sertifikat SoloLearn Introduction to HTML (asli) dan Introduction to CSS (tambahan).
 
 ## Desain
 Warna biru muda, aksen ombak, foto bulat, dan susunan Profil → Bekal → Karya → Prestasi → Kontak. Mode Laut pagi/Laut malam tersimpan di browser. Navigasi desktop horizontal, mobile memakai menu toggle. Gerakan hanya transisi ringan; reduced motion perangkat dihormati.
@@ -71,9 +73,9 @@ Warna biru muda, aksen ombak, foto bulat, dan susunan Profil → Bekal → Karya
 Font DejaVu Sans Regular/Bold disertakan di assets/fonts beserta lisensinya. Website tidak membutuhkan Google Fonts.
 
 ## Isi paket
-index.html, prestasi.html, style.css, common.js, experience.js, script.js, config.js, prestasi.js, prestasi-data.js, vercel.json, scripts/build-prestasi.mjs, assets/, asset/.
+index.html, index-en.html, prestasi.html, prestasi-en.html, style.css, common.js, experience.js, config.js, prestasi.js, prestasi-data.js, vercel.json, scripts/build-prestasi.mjs, assets/, asset/.
 
 Folder dist dibuat otomatis oleh build dan tidak disertakan agar tidak menduplikasi berkas sumber.
 
 ## Pemeriksaan
-Build berhasil. Sintaks JavaScript, identitas, persentase kemampuan, tautan, aset, dan font lokal diperiksa. Konversi suhu, dadu (batas hasil/reset), penghitung (batas/reset), dan pengembalian fokus dialog lolos simulasi DOM. Tampilan browser langsung serta deployment Vercel belum diuji.
+Paket revisi diperiksa untuk struktur ZIP, referensi aset lokal, sintaks JavaScript dan build Vercel. Tampilan browser langsung serta deployment Vercel belum diuji.
